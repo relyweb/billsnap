@@ -28,3 +28,7 @@ Or: repo Settings → Pages → Deploy from branch → `main` / root. Pushes to 
 
 ## Local
 Open `index.html` in a browser, or `python3 -m http.server`.
+
+## Required: lock licenses to your store
+In `app.js` set `CONFIG.storeId` to your Lemon Squeezy store ID (Settings → Stores, numeric). Until it's set, a valid license key from *any* Lemon Squeezy store unlocks Pro.
+Stored keys are re-checked weekly, so a cancelled or expired subscription loses Pro automatically.
